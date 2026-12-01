@@ -4,7 +4,7 @@
 
 **A CLI tool that detects and optionally removes dead code across a Go project or monorepo.**
 
-[![Go Version](https://img.shields.io/badge/Go-1.21%2B-blue)](https://golang.org/dl/)
+[![Go Version](https://img.shields.io/badge/Go-1.27.3%2B-blue)](https://golang.org/dl/)
 [![Go Reference](https://pkg.go.dev/badge/github.com/aidnetic/deadcode.svg)](https://pkg.go.dev/github.com/aidnetic/deadcode)
 [![Go Report Card](https://goreportcard.com/badge/github.com/aidnetic/deadcode)](https://goreportcard.com/report/github.com/aidnetic/deadcode)
 
